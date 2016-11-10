@@ -1,11 +1,11 @@
 ### Flurstueck
-id
-lage_index
-flaeche_t
-flaeche_r
-flaeche_l
-nutzung_t
-nutzung_l
+id</br>
+lage_index</br>
+flaeche_t</br>
+flaeche_r</br>
+flaeche_l</br>
+nutzung_t</br>
+nutzung_l</br>
 
 ### Bewirtschafter
 ### Tausch
