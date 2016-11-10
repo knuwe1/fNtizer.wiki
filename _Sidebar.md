@@ -1,2 +1,2 @@
 ## Bereiche</br>
-Datenmodel
+[[Datenmodel|datenmodel]]
